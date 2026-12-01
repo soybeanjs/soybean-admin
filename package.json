@@ -60,25 +60,25 @@
     "naive-ui": "2.45.3",
     "nprogress": "0.2.0",
     "pinia": "4.1.0",
-    "tailwind-merge": "3.7.1",
+    "tailwind-merge": "3.7.2",
     "vue": "3.5.46",
     "vue-draggable-plus": "0.6.1",
-    "vue-i18n": "11.4.23",
-    "vue-router": "5.5.1"
+    "vue-i18n": "11.4.24",
+    "vue-router": "5.6.0"
   },
   "devDependencies": {
     "@elegant-router/vue": "0.3.8",
-    "@iconify/json": "2.2.561",
+    "@iconify/json": "2.2.563",
     "@sa/scripts": "workspace:*",
     "@sa/uno-preset": "workspace:*",
     "@soybeanjs/eslint-config-vue": "^0.1.1",
     "@soybeanjs/oxc-config": "^0.2.7",
-    "@types/node": "^26.6.10",
+    "@types/node": "^26.6.11",
     "@types/nprogress": "0.2.3",
     "@vitejs/plugin-vue": "^6.0.11",
     "@vitejs/plugin-vue-jsx": "^5.1.6",
     "consola": "3.4.2",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "kolorist": "1.8.0",
     "sass": "1.108.2",
     "tsx": "^4.23.15",
@@ -91,12 +91,12 @@
     "vite-plugin-vue-devtools": "8.2.1",
     "vite-plugin-vue-transition-root-validator": "^0.1.0",
     "vite-plus": "catalog:",
-    "vue-tsc": "3.3.13"
+    "vue-tsc": "3.3.14"
   },
   "engines": {
     "node": ">=20.19.0",
     "pnpm": ">=10.5.0"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.25.1",
   "website": "https://admin.soybeanjs.cn"
 }
