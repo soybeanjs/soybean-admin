@@ -1,5 +1,33 @@
 # Changelog
 
+## [v2.3.1](https://github.com/soybeanjs/soybean-admin/compare/v2.3.0...v2.3.1) (2026-12-02)
+
+### &nbsp;&nbsp;&nbsp;🐞 Bug Fixes
+
+- **projects**: use JSON locale files for i18n Ally &nbsp;-&nbsp; by **soybean-bot** [<samp>(b8b6b)</samp>](https://github.com/soybeanjs/soybean-admin/commit/b8b6b959)
+
+### &nbsp;&nbsp;&nbsp;📖 Documentation
+
+- **readme**:
+  - update logo and asset urls &nbsp;-&nbsp; by @soybeanjs [<samp>(c0506)</samp>](https://github.com/soybeanjs/soybean-admin/commit/c0506277)
+  - migrate image URLs to img.soybeanjs.dev &nbsp;-&nbsp; by @soybeanjs [<samp>(341f4)</samp>](https://github.com/soybeanjs/soybean-admin/commit/341f4ee4)
+
+### &nbsp;&nbsp;&nbsp;🏡 Chore
+
+- **deps**:
+  - update deps &nbsp;-&nbsp; by **soybean-bot** [<samp>(c0e8a)</samp>](https://github.com/soybeanjs/soybean-admin/commit/c0e8a0d1)
+  - update deps &nbsp;-&nbsp; by **soybean-bot** [<samp>(f4a32)</samp>](https://github.com/soybeanjs/soybean-admin/commit/f4a32194)
+  - update deps &nbsp;-&nbsp; by **soybean-bot** [<samp>(960f9)</samp>](https://github.com/soybeanjs/soybean-admin/commit/960f96ad)
+- **env**:
+  - update service base URL for production and test environments &nbsp;-&nbsp; by **soybean-bot** [<samp>(0b422)</samp>](https://github.com/soybeanjs/soybean-admin/commit/0b422f46)
+- **gitattributes**:
+  - set text=auto eol=lf &nbsp;-&nbsp; by @soybeanjs [<samp>(d2dfe)</samp>](https://github.com/soybeanjs/soybean-admin/commit/d2dfefd7)
+
+### &nbsp;&nbsp;&nbsp;❤️ Contributors
+
+[![soybeanjs](https://github.com/soybeanjs.png?size=48)](https://github.com/soybeanjs)&nbsp;&nbsp;
+[soybean-bot](mailto:{{EMAIL_ot5zob3h}}),&nbsp;
+
 ## [v2.3.0](https://github.com/soybeanjs/soybean-admin/compare/v2.2.0...v2.3.0) (2026-10-09)
 
 ### &nbsp;&nbsp;&nbsp;🚀 Features
