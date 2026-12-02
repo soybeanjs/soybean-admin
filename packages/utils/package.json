@@ -1,6 +1,6 @@
 {
   "name": "@sa/utils",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "typesVersions": {
     "*": {
       "*": [
@@ -15,7 +15,7 @@
     "typecheck": "tsc --noEmit --skipLibCheck"
   },
   "dependencies": {
-    "colord": "2.10.0",
+    "colord": "2.14.1",
     "crypto-js": "4.2.0",
     "klona": "2.0.6",
     "localforage": "1.10.0",
