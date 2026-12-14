@@ -59,6 +59,10 @@ export const useAppStore = defineStore(SetupStoreId.App, () => {
     {
       label: 'English',
       key: 'en-US'
+    },
+    {
+      label: '日本語',
+      key: 'ja-JP'
     }
   ];
 
