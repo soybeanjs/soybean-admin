@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { storeToRefs } from 'pinia';
 import { $t } from '@/locales';
 import { useThemeStore } from '@/store/modules/theme';
 import SettingItem from '../../../components/setting-item.vue';
@@ -8,6 +9,7 @@ defineOptions({
 });
 
 const themeStore = useThemeStore();
+const { recommendColor, themeColors, isInfoFollowPrimary } = storeToRefs(themeStore);
 
 function handleUpdateColor(color: string, key: App.Theme.ThemeColorKey) {
   themeStore.updateThemeColors(key, color);
@@ -55,23 +57,19 @@ const swatches: string[] = [
           </p>
         </IconTooltip>
       </template>
-      <NSwitch v-model:value="themeStore.recommendColor" />
+      <NSwitch v-model:value="recommendColor" />
     </SettingItem>
 
-    <SettingItem
-      v-for="(_, key) in themeStore.themeColors"
-      :key="key"
-      :label="$t(`theme.appearance.themeColor.${key}`)"
-    >
+    <SettingItem v-for="(_, key) in themeColors" :key="key" :label="$t(`theme.appearance.themeColor.${key}`)">
       <template v-if="key === 'info'" #suffix>
-        <NCheckbox v-model:checked="themeStore.isInfoFollowPrimary">
+        <NCheckbox v-model:checked="isInfoFollowPrimary">
           {{ $t('theme.appearance.themeColor.followPrimary') }}
         </NCheckbox>
       </template>
       <div class="w-90px">
         <NColorPicker
-          :value="themeStore.themeColors[key]"
-          :disabled="key === 'info' && themeStore.isInfoFollowPrimary"
+          :value="themeColors[key]"
+          :disabled="key === 'info' && isInfoFollowPrimary"
           :show-alpha="false"
           :swatches="swatches"
           @update:value="handleUpdateColor($event, key)"

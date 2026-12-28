@@ -72,6 +72,8 @@ declare namespace Env {
      * Only valid in the development environment
      */
     readonly VITE_HTTP_PROXY?: CommonType.YesOrNo;
+    /** Whether to enable mock */
+    readonly VITE_MOCK?: CommonType.YesOrNo;
     /**
      * The auth route mode
      *
