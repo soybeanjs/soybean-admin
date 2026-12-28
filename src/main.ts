@@ -8,6 +8,11 @@ import { setupRouter } from './router';
 import App from './App.vue';
 
 async function setupApp() {
+  if (import.meta.env.VITE_MOCK === 'Y') {
+    const { worker } = await import('./service/mock/browser');
+    await worker.start({ onUnhandledFrame: 'bypass' });
+  }
+
   setupLoading();
 
   setupNProgress();

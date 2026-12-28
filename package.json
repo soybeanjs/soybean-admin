@@ -80,6 +80,7 @@
     "consola": "3.4.2",
     "eslint": "^10.16.0",
     "kolorist": "1.8.0",
+    "msw": "^3.0.13",
     "sass": "1.108.2",
     "tsx": "^4.23.15",
     "typescript": "catalog:",
@@ -98,5 +99,10 @@
     "pnpm": ">=10.5.0"
   },
   "packageManager": "pnpm@12.25.1",
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
+  },
   "website": "https://admin.soybeanjs.cn"
 }
